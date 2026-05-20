@@ -1,0 +1,12 @@
+{
+    "Aabbccc": {
+        "email": "aabbcc@gmal.com",
+        "salt": "d50510cd7dff6e7e4870ed28fced4f91",
+        "password_hash": "f18fa6ac4b49052b9f98577398373061178092281121ae09a3657d2db3e1590a"
+    },
+    "aabbcc": {
+        "email": "aabbbcc@gmail.com",
+        "salt": "7f1069c9f492f8f04bffce0770892771",
+        "password_hash": "2bf0f93703a531eaecd1cf9047ff4e24efe1c3ad18b818a5c695c7a3a02f31fc"
+    }
+}
